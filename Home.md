@@ -9,4 +9,4 @@ FIREBASE_MESSAGING_SENDER_ID = 351910964142
 FIREBASE_PROJECT_ID = babbbu-74723
 FIREBASE_BUNDLE_ID = com.bbtrain.BabBBu.ios
 BARCODE_API_KEY = 54c8fcd4feed4ec0b238
-BARCODE_API_BASE_URL = http://localhost:8080
+BARCODE_API_BASE_URL = http://openapi.foodsafetykorea.go.kr/
